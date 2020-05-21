@@ -1,9 +1,9 @@
-# 1 Image Quality Metrics
-PSNR (Peak Signal-to-Noise Ratio) [paper] [matlab code] [python code]
-SSIM (Structural Similarity) [paper] [matlab code] [python code]
-VIF (Visual Quality) [paper] [code]
-FSIM (Feature Similarity) [paper] [code]
-NIQE (Naturalness Image Quality Evaluator) [paper][matlab code][python code]
+# 1 Image Quality Metrics[link](https://zhuanlan.zhihu.com/p/54539091)
+* PSNR (Peak Signal-to-Noise Ratio) [paper] [matlab code] [python code]
+* SSIM (Structural Similarity) [paper] [matlab code] [python code]
+* VIF (Visual Quality) [paper] [code]
+* FSIM (Feature Similarity) [paper] [code]
+* NIQE (Naturalness Image Quality Evaluator) [paper][matlab code][python code]
 # 2 Dataset
    * bmvc2018 [[paper](https://arxiv.org/abs/1808.04560)][[dataset](https://daooshee.github.io/BMVC2018website/)]
 # 3 papers 
