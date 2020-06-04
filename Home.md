@@ -8,6 +8,7 @@
    * bmvc2018 [[paper](https://arxiv.org/abs/1808.04560)][[dataset](https://daooshee.github.io/BMVC2018website/)]
 # 3 papers 
 ## 2020
+* EEMEFN-Low Light Image Enhancement via Edge Enhanced MultiExposure Fusion Network（AAAI 2020）[paper][code]
 * Komal Mourya etc. Techniques for Learning to See in the Dark: A Survey[[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9077884)][code][web]
 ## 2019
 * Underexposed Photo Enhancement using Deep Illumination Estimation （CVPR 2019）[[paper](https://link.zhihu.com/?target=http%3A//jiaya.me/papers/photoenhance_cvpr19.pdf)][code]
@@ -15,6 +16,8 @@
 * Chen Chen，Qifeng Chen，Minh Do，Vladlen Koltun，Seeing Motion in the Dark（ICCV2019）[[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9009494)][code][web]
 
 ## 2018
+* Deep Retinex Decomposition for Low-Light Enhancement[ECCV20108][[paper](https://daooshee.github.io/BMVC2018website/)][[code](https://github.com/weichen582/RetinexNet)][[web](https://daooshee.github.io/BMVC2018website/)]
+
 * Learning to See in the Dark [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8578445)][code][web]
 * Chen Wei, Wenjing Wang, Wenhan Yang, Jiaying Liu，Deep Retinex Decomposition for Low-Light Enhancement[[paper](https://arxiv.org/pdf/1808.04560.pdf)][[code](https://github.com/weichen582/RetinexNet)][[web](https://daooshee.github.io/BMVC2018website/)]
 * MBLLEN: Low-light Image/Video Enhancement Using CNNs[[paper](http://phi-ai.org/project/MBLLEN/default.htm)][[code](https://github.com/Lvfeifan/MBLLEN)][[web](http://phi-ai.org/project/MBLLEN/default.htm)]
